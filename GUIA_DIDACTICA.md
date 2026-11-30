@@ -59,3 +59,9 @@ Set-ExecutionPolicy -ExecutionPolicy Unrestricted -Scope CurrentUser
 - **dry-run**: simulación que no modifica nada.
 
 Para más contexto: This project contains a PowerShell script designed to automate the basic software installation on Windows 10 and Windows 11 systems using Winget (Windows Package Manager)..
+
+## Apéndice: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaja desde la distro Ubuntu.
+2. Para sincronizar espejos desde PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y ejecuta el `.ps1` correspondiente en `scripts/`.
+3. Comprueba el resultado con `git status` y con `git ls-remote` en ambas plataformas.
