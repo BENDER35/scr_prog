@@ -1,4 +1,9 @@
-# Autoinstaller Software for Windows (Winget)
+# Mirror Status
+- GitHub: https://github.com/BENDER35/scr_prog
+- GitLab: https://gitlab.com/BENDER_5000/scr_prog
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 This project contains a PowerShell script designed to automate the basic software installation on Windows 10 and Windows 11 systems using **Winget** (Windows Package Manager).
 
